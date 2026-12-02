@@ -1,0 +1,6 @@
+aocfetch/*
+.env
+**/input.txt
+**/puzzle.html
+**/test.txt
+**/answers.json

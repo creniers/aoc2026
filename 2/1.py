@@ -1,0 +1,24 @@
+line = ""
+with open("./test.txt") as f:
+    line = f.__next__().strip()
+
+d = {
+    "r": 1,
+    "o": 2,
+    "y": 3,
+    "g": 4,
+    "b": 5,
+    "v": 6
+}
+
+cur = 1
+res = 0
+for char in line:
+    acc = d[char] - cur
+    if acc <= 0:
+        acc += 6
+    res += acc
+
+    cur = d[char]
+
+print(res)
