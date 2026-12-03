@@ -1,5 +1,5 @@
 line = ""
-with open("./input.txt") as f:
+with open("./test.txt") as f:
     line = f.__next__().strip()
 
 d = {
