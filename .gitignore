@@ -5,3 +5,4 @@ aocfetch/*
 **/test*.txt
 **/answers.json
 /aocfetch
+**/__pycache__
