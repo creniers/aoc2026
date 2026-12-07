@@ -6,3 +6,9 @@ aocfetch/*
 **/answers.json
 /aocfetch
 **/__pycache__
+
+# uv
+src/**
+.python-version
+pyproject.toml
+uv.lock
